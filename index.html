@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vikas Kumar — Backend Engineer</title>
+<meta name="description" content="Vikas Kumar — Java / Spring Boot backend engineer. 15+ production REST APIs, 390+ DSA problems, AI-integrated systems.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ COMMAND PALETTE ============ -->
+<div class="palette-overlay" id="paletteOverlay" role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="palette">
+    <div class="palette-input-row">
+      <span class="palette-prompt">›</span>
+      <input type="text" class="palette-input" id="paletteInput" placeholder="Jump to a section, or type a command…" autocomplete="off">
+      <span class="palette-hint">ESC</span>
+    </div>
+    <ul class="palette-list" id="paletteList"></ul>
+  </div>
+</div>
+
+<div class="kbd-hint" id="kbdHint"><kbd>Ctrl</kbd>/<kbd>⌘</kbd> <kbd>K</kbd> — quick jump</div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand"><span class="dot"></span>Vikas Kumar / BACKEND-ENGINEER</a>
+    <div class="nav-right">
+      <span class="status-pill"><span class="pulse"></span>OPEN TO WORK · <span id="clock">--:--:--</span> IST
+        <span class="bug-mascot" id="bugMascot" title="zero known bugs in production" role="button" tabindex="0" aria-label="Easter egg: zero known bugs in production">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+            <ellipse cx="12" cy="14.5" rx="7" ry="6" fill="#e7546f"/>
+            <path d="M5 14.5a7 6 0 0 1 14 0" fill="none" stroke="#3a0d14" stroke-width="1"/>
+            <line x1="12" y1="8.5" x2="12" y2="20.5" stroke="#2a0a10" stroke-width="1"/>
+            <circle cx="9" cy="11.5" r="1" fill="#2a0a10"/>
+            <circle cx="15" cy="11.5" r="1" fill="#2a0a10"/>
+            <circle cx="9" cy="17" r="1" fill="#2a0a10"/>
+            <circle cx="15" cy="17" r="1" fill="#2a0a10"/>
+            <circle cx="12" cy="8" r="2.6" fill="#2a0a10"/>
+            <line x1="10.3" y1="6.3" x2="8.6" y2="3.6" stroke="#2a0a10" stroke-width="1"/>
+            <line x1="13.7" y1="6.3" x2="15.4" y2="3.6" stroke="#2a0a10" stroke-width="1"/>
+          </svg>
+        </span>
+      </span>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">MENU</button>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#terminal">Terminal</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#credentials">Credentials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO / TITLE BLOCK ============ -->
+<header class="hero" id="top">
+  <div class="crosshair tl"></div>
+  <div class="crosshair tr"></div>
+  <div class="wrap">
+    <p class="eyebrow">Backend Engineer — Java / Spring Boot</p>
+    <h1 class="hero-title">Vikas <span class="accent">Kumar</span></h1>
+    <p class="hero-role"><span id="typewriter"></span><span class="tw-cursor">_</span></p>
+    <p class="hero-sub">5 months building live backend systems at LettrBlack — gamification, AI-powered endpoints, and a Reels-style media pipeline shipped to real users. 390+ DSA problems solved. Currently deepening advanced Spring &amp; DevOps.</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://drive.google.com/file/d/1VouQNbMENvBKD_9bRPQ1Hfxauh2_VStw/view?usp=sharing" target="_blank" rel="noopener">↓ Download Résumé</a>
+      <a class="btn btn-ghost" href="https://github.com/vikas3811" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/vikas3811" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="https://codolio.com/profile/vikaskr_01" target="_blank" rel="noopener">Codolio ↗</a>
+      <a class="btn btn-ghost" href="#credentials">Verify Credentials</a>
+    </div>
+
+    <div class="title-block reveal">
+      <div class="tb-cell"><div class="tb-label">Experience</div><div class="tb-value">5 months</div></div>
+      <div class="tb-cell"><div class="tb-label">REST Endpoints Shipped</div><div class="tb-value">15+</div></div>
+      <div class="tb-cell"><div class="tb-label">DSA Solved</div><div class="tb-value">390+</div></div>
+      <div class="tb-cell"><div class="tb-label">AI Endpoints Live</div><div class="tb-value">2</div></div>
+
+      <div class="tb-cell"><div class="tb-label">Primary Stack</div><div class="tb-value small">Java · Spring Boot · PostgreSQL</div></div>
+      <div class="tb-cell"><div class="tb-label">Security</div><div class="tb-value small">JWT · Firebase Auth · RBAC</div></div>
+      <div class="tb-cell"><div class="tb-label">Status</div><div class="tb-value small">Internship completed, Aug 2026</div></div>
+      <div class="tb-cell"><div class="tb-label">Currently Learning</div><div class="tb-value small">Advanced Spring → DevOps</div></div>
+    </div>
+
+    <p class="scroll-cue">↓ scroll, or press a key to open the console below</p>
+  </div>
+</header>
+
+<!-- ============ TERMINAL ============ -->
+<section class="section terminal-section" id="terminal">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">//</span>
+      <h2 class="section-title">Ask <span class="cyan">the console</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="section-desc">A real command line. Type <code>help</code> to see what it knows — <code>whoami</code>, <code>experience</code>, <code>skills</code>, <code>projects</code>, <code>contact</code>, or try <code>sudo hire-me</code>.</p>
+
+    <div class="term-window reveal">
+      <div class="term-titlebar">
+        <span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span>
+        <span class="term-path">vikas@backend:~$</span>
+      </div>
+      <div class="term-body" id="termBody" tabindex="0">
+        <div class="term-line">Welcome to VK-shell v1.0 — type <b>help</b> to get started.</div>
+      </div>
+      <div class="term-input-row">
+        <span class="term-caret">vikas@backend:~$</span>
+        <input type="text" id="termInput" class="term-input" autocomplete="off" spellcheck="false" aria-label="Terminal input">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARCHITECTURE ============ -->
+<section class="section" id="architecture">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title">System <span class="cyan">Architecture</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="section-desc">The request path behind the LettrBlack production features — from client through security and service layers down to persistence, with the modules actually shipped branching off the service layer. Packets are live.</p>
+
+    <div class="diagram-wrap reveal">
+      <svg viewBox="0 0 1080 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture diagram: Client to Spring Security to Controller to Service to JPA to PostgreSQL, with Streak, Wallet, Leaderboard, Badges, AI, and Reels modules branching from the service layer">
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill="#6fd8e0"/>
+          </marker>
+          <path id="pipePath" d="M140,178 L950,178" fill="none"/>
+          <path id="branch1" d="M665,206 L665,270 L145,270 L145,290" fill="none"/>
+          <path id="branch2" d="M665,206 L665,270 L317,270 L317,290" fill="none"/>
+          <path id="branch3" d="M665,206 L665,270 L489,270 L489,290" fill="none"/>
+          <path id="branch4" d="M665,206 L665,290" fill="none"/>
+          <path id="branch5" d="M665,206 L665,270 L833,270 L833,290" fill="none"/>
+          <path id="branch6" d="M665,206 L665,270 L1000,270 L1000,290" fill="none"/>
+        </defs>
+
+        <!-- main pipeline -->
+        <g font-family="JetBrains Mono, monospace" font-size="12">
+          <!-- Client -->
+          <rect x="20" y="150" width="120" height="56" rx="2" fill="#0e2338" stroke="#e7b24c" stroke-width="1.5"/>
+          <text x="80" y="183" fill="#eef3f8" text-anchor="middle" font-weight="700">Client</text>
+
+          <line x1="140" y1="178" x2="196" y2="178" stroke="#6fd8e0" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+          <!-- Spring Security -->
+          <rect x="200" y="150" width="150" height="56" rx="2" fill="#0e2338" stroke="#22415f" stroke-width="1.5"/>
+          <text x="275" y="176" fill="#eef3f8" text-anchor="middle">Spring</text>
+          <text x="275" y="192" fill="#eef3f8" text-anchor="middle">Security · JWT</text>
+
+          <line x1="350" y1="178" x2="406" y2="178" stroke="#6fd8e0" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+          <!-- Controller -->
+          <rect x="410" y="150" width="130" height="56" rx="2" fill="#0e2338" stroke="#22415f" stroke-width="1.5"/>
+          <text x="475" y="183" fill="#eef3f8" text-anchor="middle">Controller</text>
+
+          <line x1="540" y1="178" x2="596" y2="178" stroke="#6fd8e0" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+          <!-- Service -->
+          <rect x="600" y="150" width="130" height="56" rx="2" fill="#0e2338" stroke="#e7b24c" stroke-width="1.5"/>
+          <text x="665" y="183" fill="#eef3f8" text-anchor="middle" font-weight="700">Service</text>
+
+          <line x1="730" y1="178" x2="786" y2="178" stroke="#6fd8e0" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+          <!-- JPA -->
+          <rect x="790" y="150" width="110" height="56" rx="2" fill="#0e2338" stroke="#22415f" stroke-width="1.5"/>
+          <text x="845" y="176" fill="#eef3f8" text-anchor="middle">JPA /</text>
+          <text x="845" y="192" fill="#eef3f8" text-anchor="middle">Hibernate</text>
+
+          <line x1="900" y1="178" x2="946" y2="178" stroke="#6fd8e0" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+          <!-- Postgres -->
+          <rect x="950" y="150" width="110" height="56" rx="2" fill="#0e2338" stroke="#e7b24c" stroke-width="1.5"/>
+          <text x="1005" y="176" fill="#eef3f8" text-anchor="middle" font-weight="700">Postgre-</text>
+          <text x="1005" y="192" fill="#eef3f8" text-anchor="middle" font-weight="700">SQL</text>
+        </g>
+
+        <!-- live packets along main pipeline -->
+        <circle r="4" fill="#e7b24c">
+          <animateMotion dur="2.4s" repeatCount="indefinite" begin="0s">
+            <mpath href="#pipePath"/>
+          </animateMotion>
+        </circle>
+        <circle r="4" fill="#e7b24c">
+          <animateMotion dur="2.4s" repeatCount="indefinite" begin="1.2s">
+            <mpath href="#pipePath"/>
+          </animateMotion>
+        </circle>
+
+        <!-- dimension line under pipeline -->
+        <line x1="20" y1="230" x2="1060" y2="230" stroke="#22415f" stroke-width="1"/>
+        <line x1="20" y1="224" x2="20" y2="236" stroke="#22415f"/>
+        <line x1="1060" y1="224" x2="1060" y2="236" stroke="#22415f"/>
+        <text x="540" y="250" fill="#7f93ab" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5">REQUEST PATH — SYNCHRONOUS REST, JWT-AUTHENTICATED</text>
+
+        <!-- branch down from Service to modules -->
+        <line x1="665" y1="206" x2="665" y2="270" stroke="#e7b24c" stroke-width="1.2"/>
+
+        <g font-family="JetBrains Mono, monospace" font-size="11">
+          <line x1="665" y1="270" x2="145" y2="270" stroke="#e7b24c" stroke-width="1"/>
+          <line x1="665" y1="270" x2="1000" y2="270" stroke="#e7b24c" stroke-width="1"/>
+
+          <g>
+            <line x1="145" y1="270" x2="145" y2="290" stroke="#e7b24c" stroke-width="1"/>
+            <rect x="80" y="290" width="130" height="40" rx="2" fill="#133150" stroke="#22415f"/>
+            <text x="145" y="314" fill="#6fd8e0" text-anchor="middle">Streak</text>
+          </g>
+          <g>
+            <line x1="317" y1="270" x2="317" y2="290" stroke="#e7b24c" stroke-width="1"/>
+            <rect x="252" y="290" width="130" height="40" rx="2" fill="#133150" stroke="#22415f"/>
+            <text x="317" y="314" fill="#6fd8e0" text-anchor="middle">Wallet</text>
+          </g>
+          <g>
+            <line x1="489" y1="270" x2="489" y2="290" stroke="#e7b24c" stroke-width="1"/>
+            <rect x="424" y="290" width="130" height="40" rx="2" fill="#133150" stroke="#22415f"/>
+            <text x="489" y="314" fill="#6fd8e0" text-anchor="middle">Leaderboard</text>
+          </g>
+          <g>
+            <line x1="661" y1="270" x2="661" y2="290" stroke="#e7b24c" stroke-width="1"/>
+            <rect x="596" y="290" width="130" height="40" rx="2" fill="#133150" stroke="#22415f"/>
+            <text x="661" y="314" fill="#6fd8e0" text-anchor="middle">Badges</text>
+          </g>
+          <g>
+            <line x1="833" y1="270" x2="833" y2="290" stroke="#e7b24c" stroke-width="1"/>
+            <rect x="768" y="290" width="130" height="40" rx="2" fill="#133150" stroke="#22415f"/>
+            <text x="833" y="314" fill="#6fd8e0" text-anchor="middle">AI (Groq)</text>
+          </g>
+          <g>
+            <line x1="1000" y1="270" x2="1000" y2="290" stroke="#e7b24c" stroke-width="1"/>
+            <rect x="935" y="290" width="130" height="40" rx="2" fill="#133150" stroke="#22415f"/>
+            <text x="1000" y="314" fill="#6fd8e0" text-anchor="middle">Reels</text>
+          </g>
+        </g>
+
+        <!-- live packets branching to modules, staggered -->
+        <circle r="3.4" fill="#6fd8e0">
+          <animateMotion dur="1.8s" repeatCount="indefinite" begin="0.2s"><mpath href="#branch1"/></animateMotion>
+        </circle>
+        <circle r="3.4" fill="#6fd8e0">
+          <animateMotion dur="1.8s" repeatCount="indefinite" begin="0.7s"><mpath href="#branch2"/></animateMotion>
+        </circle>
+        <circle r="3.4" fill="#6fd8e0">
+          <animateMotion dur="1.8s" repeatCount="indefinite" begin="1.2s"><mpath href="#branch3"/></animateMotion>
+        </circle>
+        <circle r="3.4" fill="#6fd8e0">
+          <animateMotion dur="1.4s" repeatCount="indefinite" begin="0.4s"><mpath href="#branch4"/></animateMotion>
+        </circle>
+        <circle r="3.4" fill="#6fd8e0">
+          <animateMotion dur="1.8s" repeatCount="indefinite" begin="0.9s"><mpath href="#branch5"/></animateMotion>
+        </circle>
+        <circle r="3.4" fill="#6fd8e0">
+          <animateMotion dur="1.8s" repeatCount="indefinite" begin="1.5s"><mpath href="#branch6"/></animateMotion>
+        </circle>
+
+        <text x="540" y="365" fill="#7f93ab" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5">SERVICE-LAYER MODULES — LETTRBLACK PRODUCTION FEATURES</text>
+      </svg>
+    </div>
+    <p class="diagram-caption">Fig. 01 — request lifecycle for a LettrBlack API call, service-layer modules shipped independently as isolated PRs.</p>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Experience</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="exp-card reveal">
+      <div class="exp-top">
+        <div>
+          <div class="exp-role">Backend Developer Intern</div>
+          <div class="exp-org">LettrBlack Technologies</div>
+        </div>
+        <div class="exp-meta">
+          Remote<br>5 months
+          <div class="exp-status">Completed</div>
+        </div>
+      </div>
+      <div class="exp-stack">Java · Spring Boot · Firebase Auth · PostgreSQL · Cloudinary · Git</div>
+      <ul class="exp-list">
+        <li>Designed and shipped <b>15+ production REST endpoints</b> across the Streak, Wallet, Leaderboard, and Daily Challenge modules — milestone tracking, coin-transaction logic, one-attempt-per-day enforcement.</li>
+        <li>Built a <b>Badges &amp; Achievements system</b> covering 8 badge types with automated award evaluation, wired into the Wallet module to auto-disburse coins on milestone completion.</li>
+        <li>Built a <b>Reels API</b>: upload endpoint storing video in Cloudinary with metadata in PostgreSQL, plus a paginated feed with a cold-start fallback blending real uploads with Pexels content for new users.</li>
+        <li>Integrated the <b>Groq LLM API</b> to ship 2 AI-powered endpoints — text Q&amp;A and vision-capable flashcard generation — using llama-3.3-70b-versatile and llama-4-scout-17b.</li>
+        <li>Debugged production issues: a masked 403 from a missing Spring Security permit, a Hibernate DDL failure on a new NOT NULL column, and a Firebase auth null-principal bug.</li>
+        <li>Authored complete <b>Postman collections</b> and schema-to-response contracts for a 3-person Android team; every feature shipped as an isolated, peer-reviewed PR, deployed via GitHub → Render auto-redeploy.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="proj-grid">
+      <div class="proj-card reveal">
+        <div class="proj-head">
+          <div class="proj-name">TaskFlow</div>
+          <div class="proj-tag">Team Task Manager</div>
+        </div>
+        <p class="proj-desc">A collaborative task manager where teams create projects, assign tasks, and track progress with role-based access.</p>
+        <div class="proj-stack">
+          <span class="chip">Spring Boot</span><span class="chip">Spring Security</span><span class="chip">JWT</span><span class="chip">PostgreSQL</span><span class="chip">React</span>
+        </div>
+        <ul class="proj-points">
+          <li>Built the complete backend independently — 8+ REST endpoints for project/task management on a normalized PostgreSQL schema.</li>
+          <li>JWT-based auth with token issuance, validation, and refresh handling.</li>
+          <li>RBAC for admin/member roles with endpoint-level authorization, correct 401/403 responses, consumed by a React/Vite frontend.</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/vikas3811" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-head">
+          <div class="proj-name">ReadSphere</div>
+          <div class="proj-tag">Digital Library Platform</div>
+        </div>
+        <p class="proj-desc">A digital library platform where users discover and read books, with recommendations driven by reading history and preferences.</p>
+        <div class="proj-stack">
+          <span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">Firebase Auth</span><span class="chip">Liquibase</span><span class="chip">JPA</span>
+        </div>
+        <ul class="proj-points">
+          <li>Full backend on an 8-table PostgreSQL schema with Firebase Auth and Liquibase-managed migrations.</li>
+          <li>Recommendation engine scoring titles across 5 dimensions: genre, author, popularity, language, rating.</li>
+          <li>FREE / PREMIUM tier enforcement with monthly read/download quotas and tier-based pricing logic.</li>
+        </ul>
+        <a class="proj-link" href="https://github.com/vikas3811" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-grid reveal">
+      <div class="skill-group">
+        <h3>Language</h3>
+        <ul><li>Java</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Backend</h3>
+        <ul>
+          <li>Spring Boot</li><li>Spring MVC</li><li>Spring Security</li><li>Hibernate / JPA</li><li>REST API Design</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Data</h3>
+        <ul>
+          <li>PostgreSQL</li><li>SQL</li><li>JDBC</li><li>Schema Design</li><li>Liquibase Migrations</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Auth &amp; Security</h3>
+        <ul>
+          <li>JWT</li><li>Spring Security</li><li>Firebase Auth</li><li>RBAC</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Tooling</h3>
+        <ul>
+          <li>Postman</li><li>IntelliJ IDEA</li><li>VS Code</li><li>GitHub Copilot</li><li>Claude</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Core CS</h3>
+        <ul>
+          <li>Data Structures &amp; Algorithms</li><li>DBMS</li><li>Operating Systems</li><li>SDLC</li><li>OOD</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DSA / CODOLIO ============ -->
+<section class="section" id="dsa">
+  <div class="wrap">
+    <div class="dsa-panel reveal">
+      <div>
+        <div class="dsa-num" id="dsaCounter">0</div>
+        <div class="dsa-label">Data Structures &amp; Algorithms problems solved</div>
+        <div class="dsa-sources">
+          <span class="chip">GeeksforGeeks</span><span class="chip">LeetCode</span><span class="chip">HackerRank</span>
+        </div>
+      </div>
+      <a class="btn btn-primary" href="https://codolio.com/profile/vikaskr_01" target="_blank" rel="noopener">View full log on Codolio ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CREDENTIALS ============ -->
+<section class="section" id="credentials">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Credentials</h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="section-desc">Every certificate below opens the original file — nothing here is a screenshot.</p>
+
+    <div class="cred-grid">
+      <div class="cred-card reveal">
+        <div class="stamp">VERIFIED</div>
+        <div class="cred-org">GeeksforGeeks</div>
+        <div class="cred-title">Java Backend Development Program</div>
+        <div class="cred-year">12-week internship training · 2025</div>
+        <a class="cred-verify" href="https://drive.google.com/file/d/1dmHVIsIxAAQrZocWTEUS5TwkWFh2HOM5/view?usp=sharing" target="_blank" rel="noopener">Open certificate ↗</a>
+      </div>
+
+      <div class="cred-card reveal">
+        <div class="stamp">VERIFIED</div>
+        <div class="cred-org">Incapp</div>
+        <div class="cred-title">Java Technology &amp; DSA using Java</div>
+        <div class="cred-year">2024</div>
+        <a class="cred-verify" href="https://drive.google.com/file/d/1jD7e8QnUnwszasfo_x_QI0K6AGSGjpqK/view?usp=sharing" target="_blank" rel="noopener">Open certificate ↗</a>
+      </div>
+
+      <div class="cred-card reveal">
+        <div class="stamp">VERIFIED</div>
+        <div class="cred-org">LettrBlack Technologies</div>
+        <div class="cred-title">LOR &amp; Internship Completion Certificate</div>
+        <div class="cred-year">March – August 2026</div>
+        <a class="cred-verify" href="https://drive.google.com/file/d/189YE3FM-_Qm-m_tURT7ZGydM56swWUOJ/view?usp=sharing" target="_blank" rel="noopener">Open certificate ↗</a>
+      </div>
+
+      <div class="cred-card reveal">
+        <div class="stamp">RÉSUMÉ</div>
+        <div class="cred-org">Vikas Kumar</div>
+        <div class="cred-title">Full Résumé (PDF)</div>
+        <div class="cred-year">Updated 2026</div>
+        <a class="cred-verify" href="https://drive.google.com/file/d/1VouQNbMENvBKD_9bRPQ1Hfxauh2_VStw/view?usp=sharing" target="_blank" rel="noopener">Download résumé ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-num">06</span>
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="reveal">
+      <div class="edu-row">
+        <div>
+          <div class="edu-school">Galgotias University, Greater Noida</div>
+          <div class="edu-degree">B.Tech, Computer Science &amp; Engineering — CGPA 7.81</div>
+        </div>
+        <div class="edu-meta">Oct 2022 – Present</div>
+      </div>
+      <div class="edu-row">
+        <div>
+          <div class="edu-school">Vigyananand Kendriya Vidyalaya, Siwan, Bihar</div>
+          <div class="edu-degree">Class XII: 78.4% · Class X: 80%</div>
+        </div>
+        <div class="edu-meta">2019 – 2022</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="crosshair bl"></div>
+    <div class="crosshair br"></div>
+    <h2 class="contact-title">Let's ship<br>something.</h2>
+    <p class="contact-sub">Open to backend engineering roles — Java / Spring Boot.</p>
+    <div class="contact-cta">
+      <a class="btn btn-primary" href="mailto:vikaskr3811@gmail.com">vikaskr3811@gmail.com</a>
+      <a class="btn btn-ghost" href="tel:+916202776466">+91 6202776466</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/vikas3811" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="https://github.com/vikas3811" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  DWG NO. VK-2026 · REV D · BUILT WITH HTML / CSS / JS
+</footer>
+
+<div class="easter-toast" id="easterToast">🎉 You found it. Most people just scroll — you dug in. That's the same instinct behind 390+ DSA problems. Let's talk: <a href="mailto:vikaskr3811@gmail.com">vikaskr3811@gmail.com</a></div>
+
+<script src="script.js"></script>
+</body>
+</html>
